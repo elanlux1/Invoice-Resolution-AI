@@ -1,0 +1,13 @@
+slot_id,segment,side,status,role_band,staff_size_range,period_start,period_end,invoice_count,distinct_disputed_invoice_count,eligible_case_count,unresolved_eligible_count,recent_case_verified_or_reported,case_reason_codes,active_minutes_typical_or_range,elapsed_days_typical_or_range,staff_hourly_cost_or_range,currency,contested_amount_range,approved_credit_range,actual_payment_timing_evidence,existing_workflow,existing_solution_sufficient,remaining_gap_evidence,source_data_available,authority_or_permission_status,modeled_benefit_range,cost_assumptions,decision_authority,price_test_response,credible_next_step,recurring_need,response_evidence_confidence,G1,G2,G3,non_sensitive_notes
+SLOT-01,Freight forwarding,Supplier AR,Not started,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+SLOT-02,Freight forwarding,Supplier AR,Not started,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+SLOT-03,Freight forwarding,Supplier AR,Not started,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+SLOT-04,Freight forwarding,Supplier AR,Not started,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+SLOT-05,Freight forwarding,Supplier AR,Not started,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+SLOT-06,Freight forwarding,Supplier AR,Not started,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+SLOT-07,Wholesale distribution,Supplier AR,Not started,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+SLOT-08,Wholesale distribution,Supplier AR,Not started,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+SLOT-09,Freight procurement,Buyer AP,Not started,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+SLOT-10,Freight procurement,Buyer AP,Not started,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+SLOT-11,Wholesale procurement,Buyer AP,Not started,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+SLOT-12,Wholesale procurement,Buyer AP,Not started,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,

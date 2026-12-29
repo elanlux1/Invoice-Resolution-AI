@@ -1,0 +1,26 @@
+# Project charter | Invoice Resolution AI
+
+29 December 2026. Project initialized as an independent AI product management portfolio and commercial discovery initiative.
+
+## Purpose
+
+Investigate whether supplier finance teams face a recurring, measurable post-invoice dispute reconciliation problem and whether a traceable, human-supervised AI workflow offers sufficient benefit over existing tools. Demonstrate end-to-end PM capability: evidence-based discovery, stakeholder and workflow analysis, commercial validation, strategy, requirements, UX, AI architecture and evaluation, deployment and honest portfolio reporting.
+
+Primary customer hypothesis: freight forwarders/logistics suppliers; secondary wholesale and distribution. Accounts receivable, credit control and billing are target users; finance leadership is the potential economic buyer. Accounts payable/procurement provide counterpart evidence. Sector and geography are hypotheses, not confirmed demand.
+
+## Scope and guardrails
+
+- Review already-issued contested invoices and distinguish them from late but undisputed invoices, valid credits and pre-billing exceptions.
+- Candidate workflow: human-verified factual reconciliation of invoice lines, purchase orders, agreed rates, proof of delivery and authorized communications; evidence and missing-item references, suggested next steps, case ownership.
+- No autonomous external messages, accounting changes, payments, credits, collections or contractual adjudication.
+- Existing or customer-authorized data only. **No synthetic or fabricated operational data or customer findings, even when evidence is missing.** Historical pilot proposals are preserved, but their optional synthetic-data provision is superseded by this rule. Privacy, credentials and confidential source documents stay outside this public repository.
+- The founder is the product manager and sole approval authority. Existing desk research is retained; no claims of validated customer demand, real interviews, revenue, deployment or AI performance.
+- Governance: this repository is the source of truth for this project's public-safe documents and later code. The original source documents are copied with provenance; the broader venture remains separate.
+
+## Current gate
+
+Phase 3B customer discovery. Collect 12 independent interviews (6 freight AR, 2 wholesale AR, 4 buyer AP), validate recurrence, quantified benefit, evidence access, competitor gaps and credible purchase intent using the [existing scorecard](../06_Business_Validation/PHASE_3B_INVOICE_DISPUTES_VALIDATION_SCORECARD.md). A passed gate supports a separately approved pilot proposal; it does not authorize implementation, spend or outreach automatically. Current verified completed interviews: 0. First task: recruit a qualified voluntary participant through a permitted channel, run the structured interview, and record authorized de-identified evidence privately.
+
+## Success measures for later assessment
+
+Active investigation minutes, evidence-readiness and resolution outcomes, correct source-linked responses, incorrect/confident unsupported claims, abstention on missing evidence, human approval performance, processing costs, user adoption and verified economic impact. Baselines and targets must be established by real evidence and approved before evaluation. No performance numbers are claimed here.

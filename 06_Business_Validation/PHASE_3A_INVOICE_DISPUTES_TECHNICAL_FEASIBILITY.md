@@ -1,0 +1,27 @@
+# Phase 3A | Technical feasibility: invoice disputes
+
+25 December 2026. Proposed, not implemented or data-tested. Purpose: reduce manual factual reconciliation and evidence assembly for already-issued contested B2B invoices.
+
+## Inputs and workflow
+
+1. Obtain customer-authorized read-only exports, with minimum relevant fields, access controls and defined deletion/retention. Begin with a limited historical sample, not live ERP access, inbox credentials or payment details.
+2. Profile invoice header and line exports, customer ID, invoice ID/date/currency/amount, unique line ID, PO and rate/contract reference/version, shipment/load/service ID, delivery/receipt/POD record and evidence location. Add dispute episode ID, disputed lines/amount/currency, reason, opened/closed/reopened timestamp, owner, state, evidence status, approved credit notes and applied payment records. No bank credentials or bank account data required; customer supplies permitted accounting status extracts. Invoice ID is not a universally unique case ID.
+3. Validate uniqueness, missing and broken references, duplicate cases versus separate dispute episodes, line totals, currencies, debit/credit and payment links. Check timestamps and source versions. Preserve provenance and source; flag unmatched/ambiguous references, never invent a match. Avoid contradictory or double-counted cases.
+4. Compare invoice line to agreed PO/rate and delivery/service record; rules produce variance and missing evidence, not a legally binding conclusion. Keep quantity, rate, charge/tax and documentation flags distinct; ambiguous contractual/tax or performance issues go to customer specialist. Human checks each suggested match and legitimate credit.
+5. Produce case packet and action register: case ID, invoice references, contested amount, evidence/reference, documented mismatch, missing item, assigned customer owner and proposed next step. Distinguish evidence ready from customer-accepted resolution; no autonomous messages, credits, invoices, collection or payment initiation.
+6. Customer verifies outcome and reconciles actual applied payments/approved credits. Record closure reason separately from invoice settlement; multiple dispute episodes may affect a single invoice. Preserve audit trail of original source, proposed interpretation, approver, decision and date.
+
+Official documentation shows read/export functionality, not guaranteed completeness for any target: [Xero export invoices and bills](https://central.xero.com/0/article/Export-invoices-and-bills?userregion=true), [aged receivables detail](https://central.xero.com/0/article/Aged-Receivables-Detail-report-New), [QuickBooks report/list export](https://quickbooks.intuit.com/learn-support/en-global/help-article/list-management/export-data-reports-lists-quickbooks-online/L1xleDrLp_ROW_en?uid=litfe80z), [QBO AR aging](https://quickbooks.intuit.com/learn-support/en-us/help-article/accounts-receivable-reports/run-accounts-receivable-aging-report/L4N7PC2hg_US_en_US?uid=lb868qz8), [Dynamics AP matching](https://learn.microsoft.com/en-us/dynamics365/finance/accounts-payable/accounts-payable-invoice-matching). I11 identifies actual carrier evidence expectations. Accounting exports typically need supplementary operations records. No assumption of available TMS API, universal invoice IDs, complete reason history or access to a buyer's portal.
+
+## Measurement design (subject to approval and access)
+
+| Metric | Definition / caveat |
+|---|---|
+| Disputed invoice incidence | Distinct invoices with a recorded dispute in defined exposure window divided by eligible issued invoices in the same cohort; compare like exposure. AP exceptions and late-payment rates are not dispute rates. |
+| Manual effort | Active staff minutes researching/assembling each case, excluding waiting; compare baseline and pilot of similar complexity. |
+| Resolution elapsed time | Time from case opening to verified accepted resolution; report still-open cases separately, including age; separate third-party waiting. |
+| Evidence readiness | Cases with required verified documents/eligible cases; record reason/source for missing items. Not equivalent to accepted resolution. |
+| Reopened or duplicate cases | Count distinct eligible episodes and valid reopenings in a defined observation window; exclude confirmed duplicate later records, preserve ambiguous ones flagged. |
+| Financial outcome | Valid disputed amount, agreed credits, open balance and actual applied payment separately, consistent currency; compare eligible matched cohorts and timing; verify incremental attributable recovery versus legitimate adjustments; no full invoice-face-value savings claim. |
+
+If available, request a consistent 90-day historical cohort in future authorized pilot; compare selected similar cases and document selection/limitations. Pilot case sample is not a statistically representative dispute incidence measure. Before actual data handling, agree confidentiality, customer authority, retention/deletion, restricted storage, no sharing of customer materials in public repository and secure transfer. Obtain specialist advice where necessary. Start with deterministic reconciliation and human verification; AI-assisted classification/extraction might be tested later only where accuracy, privacy, permissions, and auditability are demonstrated. AI is not required for initial feasibility. Technical feasibility remains conditional on complete authorized sources and tolerable per-case work. No implementation authorized/completed.

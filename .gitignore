@@ -1,0 +1,19 @@
+# Local secrets and private records (public repository)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets/
+private/
+data/raw/
+data/customer/
+data/private/
+interviews/private/
+interviews/recordings/
+customer_exports/
+__pycache__/
+.venv/
+node_modules/
+.DS_Store

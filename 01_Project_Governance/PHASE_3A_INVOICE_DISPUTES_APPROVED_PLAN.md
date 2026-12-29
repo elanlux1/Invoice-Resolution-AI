@@ -1,0 +1,5 @@
+# Phase 3A | Invoice disputes focused investigation (OPP-001)
+
+Founder approval in conversation: "approved". Date: 25 December 2026. Preserve completed OPP-012 software license audit research, pause further investigation/outreach for that opportunity; focus this desk research on OPP-001. Both opportunities remain open; no final commercialization decision.
+
+Objective: find an evidence-backed, measurable, commercially feasible B2B invoice dispute workflow capable of international delivery by one founder. Investigate supplier (AR) and buyer (AP) sides. Research 10 hypotheses INV-001–010; six sectors; causes, frequency, financial impacts, workarounds, direct/indirect competitors, pricing and feedback, acquisition, technical feasibility. Apply the existing seven weighted criteria to both opportunities where evidence is adequate; unknowns blank. Compare and recommend for founder review. No customer outreach, expenditure, confidential customer material, development, collections execution, legal advice, payment actions or commercial commitment. Publish public research only. Verify repository updates and summarize directly.

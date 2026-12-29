@@ -1,0 +1,13 @@
+# Customer discovery
+
+Current state: recruitment preparation complete; customer interviews not yet verified.
+
+- [Approved Phase 3B execution plan](../01_Project_Governance/PHASE_3B_INVOICE_DISPUTES_EXECUTION_PLAN.md)
+- [Historical checkpoint](../01_Project_Governance/PHASE_3B_INVOICE_DISPUTES_CHECKPOINT.md)
+- [Structured interview guide](../06_Business_Validation/PHASE_3B_INVOICE_DISPUTES_INTERVIEW_GUIDE.md)
+- [Public recruitment research](../06_Business_Validation/PHASE_3B_INVOICE_DISPUTES_RECRUITMENT_SOURCES.md)
+- [Generic outreach message templates](../06_Business_Validation/PHASE_3B_INVOICE_DISPUTES_OUTREACH_PACK.md)
+- [Blank interview register template](../06_Business_Validation/PHASE_3B_INVOICE_DISPUTES_INTERVIEW_REGISTER_TEMPLATE.csv)
+- [Validation scorecard and evidence rules](../06_Business_Validation/PHASE_3B_INVOICE_DISPUTES_VALIDATION_SCORECARD.md)
+
+The 12 template rows are recruitment slots, not completed interviews or synthetic evidence. Keep filled registers, contact information and recordings in authorized private storage. No new outreach or customer commitments were made by the repository migration.
