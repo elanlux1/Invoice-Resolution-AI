@@ -1,0 +1,48 @@
+# Invoice Resolution AI
+
+Independent B2B AI product management portfolio and venture discovery project led by Awunti Elan.
+
+**Current phase: customer discovery (Phase 3B).** Market research and initial competitor/feasibility assessment are complete. No customer validation, pilot, PRD, or MVP is claimed.
+
+## Product hypothesis
+
+Explore whether a human-supervised AI agent can reduce the time required for supplier-side finance teams to investigate already-issued disputed invoices by reconciling invoice lines, purchase orders, agreed rates, delivery evidence and permitted communications. The first target is freight forwarding/logistics suppliers, with wholesale as a secondary segment. Buyer accounts payable teams provide counterparty insight.
+
+The proposed agent would surface traceable discrepancies and missing documents and recommend next actions. It would not autonomously send emails, alter invoices, issue credits or initiate payments.
+
+## Project status as of 29 December 2026
+
+| Stage | Status |
+| --- | --- |
+| Market research | Completed desk research: 26 evidence entries |
+| Competitor analysis | Completed initial review: 13 offerings |
+| Commercial and technical feasibility | Initial assessment; assumptions remain unvalidated |
+| Customer discovery | Recruitment preparation complete; 24 public company examples; no completed interviews verified |
+| Product strategy and PRD | Pending validated discovery |
+| UX, MVP, AI evaluation and deployment | Not started |
+
+Next milestone: complete the approved discovery sample (6 freight AR, 2 wholesale AR, 4 buyer AP interviews) and evaluate gates before any build or pilot decision.
+
+## Workspace
+
+- [Project charter](01_Project_Governance/CHARTER.md)
+- [Project roadmap](01_Project_Governance/ROADMAP.md)
+- [Phase 3A market evidence](02_Market_Research/PHASE_3A_INVOICE_DISPUTES_EVIDENCE.md)
+- [Problem hypotheses and prioritization](03_Opportunity_Register/PHASE_3A_INVOICE_DISPUTES_PRIORITIZATION.md)
+- [Competitor analysis](04_Competitor_Analysis/PHASE_3A_INVOICE_DISPUTES_COMPETITORS.md)
+- [Customer discovery workspace](05_Customer_Discovery/README.md)
+- [Validation scorecard](06_Business_Validation/PHASE_3B_INVOICE_DISPUTES_VALIDATION_SCORECARD.md)
+- [Technical feasibility](06_Business_Validation/PHASE_3A_INVOICE_DISPUTES_TECHNICAL_FEASIBILITY.md)
+- [Product strategy](07_Product_Strategy/README.md)
+- [MVP development](08_MVP_Development/README.md)
+- [AI evaluation](09_AI_Evaluation/README.md)
+- [Deployment](10_Deployment/README.md)
+- [Portfolio launch post draft](11_Portfolio/PROJECT_LAUNCH_LINKEDIN_DRAFT.md)
+- [Migration record and source provenance](01_Project_Governance/MIGRATION_REGISTER.md)
+- [Project operating instructions](AGENTS.md)
+
+## Data and evidence
+
+This is the canonical repository for project documentation, code and approved public artifacts going forward. It is public. Do not commit raw customer records, private correspondence or transcripts, credentials, personal contact data, or sensitive company information. Store restricted evidence only in approved private storage; publish anonymized aggregate findings only with authorization. Never invent customer data, operational records or results; missing inputs remain unknown. The legacy research files are preserved as historical records, and current project governance takes precedence where older proposals differ.
+
+The broader Global B2B Venture archive remains unchanged. This project is independent portfolio work, not a claim of employment or customer adoption.
