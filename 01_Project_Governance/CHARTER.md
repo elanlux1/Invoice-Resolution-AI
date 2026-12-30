@@ -17,6 +17,10 @@ Primary customer hypothesis: freight forwarders/logistics suppliers; secondary w
 - The founder is the product manager and sole approval authority. Existing desk research is retained; no claims of validated customer demand, real interviews, revenue, deployment or AI performance.
 - Governance: this repository is the source of truth for this project's public-safe documents and later code. The original source documents are copied with provenance; the broader venture remains separate.
 
+## Team and stakeholder governance (30 December 2026)
+
+Awunti Elan remains the sole real owner, product manager and approval authority. See the [internal team and role register](TEAM_AND_ROLES.md) for named proposed AI-role aliases, review responsibilities and handoffs, and the [customer and stakeholder register](../05_Customer_Discovery/CUSTOMER_STAKEHOLDER_REGISTER.md) for actual public company candidates and desired participant roles. AI aliases do not represent employees or active deployments. Named customer participants are not verified; their actual identities must remain private.
+
 ## Current gate
 
 Phase 3B customer discovery. Collect 12 independent interviews (6 freight AR, 2 wholesale AR, 4 buyer AP), validate recurrence, quantified benefit, evidence access, competitor gaps and credible purchase intent using the [existing scorecard](../06_Business_Validation/PHASE_3B_INVOICE_DISPUTES_VALIDATION_SCORECARD.md). A passed gate supports a separately approved pilot proposal; it does not authorize implementation, spend or outreach automatically. Current verified completed interviews: 0. First task: recruit a qualified voluntary participant through a permitted channel, run the structured interview, and record authorized de-identified evidence privately.

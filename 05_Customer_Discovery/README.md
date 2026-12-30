@@ -5,6 +5,7 @@ Current state: recruitment preparation complete; customer interviews not yet ver
 - [Approved Phase 3B execution plan](../01_Project_Governance/PHASE_3B_INVOICE_DISPUTES_EXECUTION_PLAN.md)
 - [Historical checkpoint](../01_Project_Governance/PHASE_3B_INVOICE_DISPUTES_CHECKPOINT.md)
 - [Structured interview guide](../06_Business_Validation/PHASE_3B_INVOICE_DISPUTES_INTERVIEW_GUIDE.md)
+- [Customer and stakeholder register](CUSTOMER_STAKEHOLDER_REGISTER.md)
 - [Public recruitment research](../06_Business_Validation/PHASE_3B_INVOICE_DISPUTES_RECRUITMENT_SOURCES.md)
 - [Generic outreach message templates](../06_Business_Validation/PHASE_3B_INVOICE_DISPUTES_OUTREACH_PACK.md)
 - [Blank interview register template](../06_Business_Validation/PHASE_3B_INVOICE_DISPUTES_INTERVIEW_REGISTER_TEMPLATE.csv)

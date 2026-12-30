@@ -26,11 +26,13 @@ Next milestone: complete the approved discovery sample (6 freight AR, 2 wholesal
 ## Workspace
 
 - [Project charter](01_Project_Governance/CHARTER.md)
+- [Internal team and governance roles](01_Project_Governance/TEAM_AND_ROLES.md)
 - [Project roadmap](01_Project_Governance/ROADMAP.md)
 - [Phase 3A market evidence](02_Market_Research/PHASE_3A_INVOICE_DISPUTES_EVIDENCE.md)
 - [Problem hypotheses and prioritization](03_Opportunity_Register/PHASE_3A_INVOICE_DISPUTES_PRIORITIZATION.md)
 - [Competitor analysis](04_Competitor_Analysis/PHASE_3A_INVOICE_DISPUTES_COMPETITORS.md)
 - [Customer discovery workspace](05_Customer_Discovery/README.md)
+- [Customer and stakeholder register](05_Customer_Discovery/CUSTOMER_STAKEHOLDER_REGISTER.md)
 - [Validation scorecard](06_Business_Validation/PHASE_3B_INVOICE_DISPUTES_VALIDATION_SCORECARD.md)
 - [Technical feasibility](06_Business_Validation/PHASE_3A_INVOICE_DISPUTES_TECHNICAL_FEASIBILITY.md)
 - [Product strategy](07_Product_Strategy/README.md)
