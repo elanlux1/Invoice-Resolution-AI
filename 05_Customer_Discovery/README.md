@@ -6,6 +6,7 @@ Current state: recruitment preparation complete; customer interviews not yet ver
 - [90-day evidence intake and six source-document specifications (real customer data pending)](90_DAY_EVIDENCE_REQUEST/README.md)
 - [90-day synthetic training fixture and six populated scenario reports](SIMULATION_90_DAY/README.md)
 - [Leadership interview summary (practice only)](PRACTICE_ONLY/LEADERSHIP_INTERVIEW_SUMMARY.md)
+- [Financial Controller interview summary (practice only; completed)](PRACTICE_ONLY/FINANCIAL_CONTROLLER_INTERVIEW_SUMMARY.md)
 - [Approved Phase 3B execution plan](../01_Project_Governance/PHASE_3B_INVOICE_DISPUTES_EXECUTION_PLAN.md)
 - [Historical checkpoint](../01_Project_Governance/PHASE_3B_INVOICE_DISPUTES_CHECKPOINT.md)
 - [Structured interview guide](../06_Business_Validation/PHASE_3B_INVOICE_DISPUTES_INTERVIEW_GUIDE.md)
