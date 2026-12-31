@@ -21,7 +21,7 @@ The proposed agent would surface traceable discrepancies and missing documents a
 | Product strategy and PRD | Pending validated discovery |
 | UX, MVP, AI evaluation and deployment | Not started |
 
-Next milestone: complete the approved discovery sample (6 freight AR, 2 wholesale AR, 4 buyer AP interviews) and evaluate gates before any build or pilot decision.
+Next milestone: obtain authorized, project-specific source records for the proposed 90-day period (six evidence requests prepared, no records received), then complete the approved discovery sample (6 freight AR, 2 wholesale AR, 4 buyer AP interviews) and evaluate gates before any build or pilot decision.
 
 ## Workspace
 
@@ -32,6 +32,7 @@ Next milestone: complete the approved discovery sample (6 freight AR, 2 wholesal
 - [Problem hypotheses and prioritization](03_Opportunity_Register/PHASE_3A_INVOICE_DISPUTES_PRIORITIZATION.md)
 - [Competitor analysis](04_Competitor_Analysis/PHASE_3A_INVOICE_DISPUTES_COMPETITORS.md)
 - [Customer discovery workspace](05_Customer_Discovery/README.md)
+- [90-day evidence intake and six document specifications](05_Customer_Discovery/90_DAY_EVIDENCE_REQUEST/README.md)
 - [Customer and stakeholder register](05_Customer_Discovery/CUSTOMER_STAKEHOLDER_REGISTER.md)
 - [Validation scorecard](06_Business_Validation/PHASE_3B_INVOICE_DISPUTES_VALIDATION_SCORECARD.md)
 - [Technical feasibility](06_Business_Validation/PHASE_3A_INVOICE_DISPUTES_TECHNICAL_FEASIBILITY.md)
