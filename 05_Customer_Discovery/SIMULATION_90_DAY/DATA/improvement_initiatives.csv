@@ -1,0 +1,7 @@
+initiative_id,name,start_date,end_date,status,objective,reported_qualitative_outcome,outcome_evidence_status,provenance
+SIM-INIT-01,Central accounting ledger,2026-06-01,2026-08-15,IMPLEMENTED,Consolidate invoice and payment reporting,Improved posting and visibility; dispute reconciliation still split across sources,No measured comparable before/after outcome in fixture,SYNTHETIC_SCENARIO
+SIM-INIT-02,Standardize intake and routing,2026-07-01,2026-09-01,IMPLEMENTED,Standard reason capture and ownership,More consistent intake and assignment; investigation remains manual,No adoption or effect estimate in fixture,SYNTHETIC_SCENARIO
+SIM-INIT-03,Shared dispute tracker,2026-08-01,2026-09-15,IMPLEMENTED,Track open disputes across teams,Shared tracking is available; manual updates and data timeliness remain constraints,No measured comparable outcome in fixture,SYNTHETIC_SCENARIO
+SIM-INIT-04,Payment reminders,2026-08-15,2026-09-15,IMPLEMENTED,Reduce manual reminder work,Routine reminders reduce follow-up work; contested amounts still need investigation,No isolated dispute impact in fixture,SYNTHETIC_SCENARIO
+SIM-INIT-05,Escalation process,2026-09-01,2026-09-20,IMPLEMENTED,Clarify management review,Escalation ownership clarified; cross-team waiting persists,No measured comparable outcome in fixture,SYNTHETIC_SCENARIO
+SIM-INIT-06,Staff process training,2026-09-20,2026-10-10,IMPLEMENTED,Improve process understanding,Procedures understood more consistently; resolution remains dependent on experience,No measured comparable outcome in fixture,SYNTHETIC_SCENARIO

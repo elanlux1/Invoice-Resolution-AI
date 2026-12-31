@@ -1,0 +1,8 @@
+system_id,system_label,owner_role,logical_entities,link_key,fixture_delivery_format,actual_api_capability
+SIM-ERP,Fictional accounting/AR ledger,Financial Controller,invoices; invoice_lines; payments; adjustments; ar_snapshots,invoice_id,CSV,NOT_APPLICABLE_SIMULATION
+SIM-ORDER,Fictional purchase order/rate register,Operations Manager,purchase_orders,po_id / service_id,CSV,NOT_APPLICABLE_SIMULATION
+SIM-TMS,Fictional freight delivery register,Operations Manager,delivery_evidence,delivery_id / service_id,CSV,NOT_APPLICABLE_SIMULATION
+SIM-CASE,Fictional dispute case manager,Head of AR,disputes; dispute_events; disputed_lines; evidence_register,dispute_id,CSV,NOT_APPLICABLE_SIMULATION
+SIM-WORKLOG,Fictional activity and workload tracker,Head of AR,investigation_activity; daily_workload,dispute_id / day,CSV,NOT_APPLICABLE_SIMULATION
+SIM-COMMS,Fictional communications metadata log,Finance Operations Manager,communications,dispute_id,CSV,NOT_APPLICABLE_SIMULATION
+SIM-SURVEY,Fictional customer feedback log,Finance Operations Manager,feedback,dispute_id,CSV,NOT_APPLICABLE_SIMULATION

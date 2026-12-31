@@ -3,7 +3,8 @@
 Current state: recruitment preparation complete; customer interviews not yet verified. Leadership-first sequence selected by Awunti on 31 December 2026; interview finance leadership, then process owners, frontline staff and relevant cross-functional stakeholders.
 
 - [Leadership-first interview plan](LEADERSHIP_FIRST_DISCOVERY.md)
-- [90-day evidence intake and six source-document specifications](90_DAY_EVIDENCE_REQUEST/README.md)
+- [90-day evidence intake and six source-document specifications (real customer data pending)](90_DAY_EVIDENCE_REQUEST/README.md)
+- [90-day synthetic training fixture and six populated scenario reports](SIMULATION_90_DAY/README.md)
 - [Leadership interview summary (practice only)](PRACTICE_ONLY/LEADERSHIP_INTERVIEW_SUMMARY.md)
 - [Approved Phase 3B execution plan](../01_Project_Governance/PHASE_3B_INVOICE_DISPUTES_EXECUTION_PLAN.md)
 - [Historical checkpoint](../01_Project_Governance/PHASE_3B_INVOICE_DISPUTES_CHECKPOINT.md)

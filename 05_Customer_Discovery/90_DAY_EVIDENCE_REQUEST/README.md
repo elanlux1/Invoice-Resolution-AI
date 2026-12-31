@@ -29,3 +29,7 @@ These are six prepared specifications, not filled customer reports. As of prepar
 6. David and Omar prepare workflow/financial/data analysis, Maya organizes customer interviews, Sarah reviews customer alignment and evidence, Awunti approves the next step as product manager. Pending source evidence does not pass discovery gates.
 
 See [practice interview summary](../PRACTICE_ONLY/LEADERSHIP_INTERVIEW_SUMMARY.md) for hypotheses only. Actual customer interview counts and validation scorecard remain unchanged.
+
+## Subsequent simulation-only decision
+
+The PM authorized a temporary exception for the new project's fictional exercise during discovery interviews. See [DR-002](../../01_Project_Governance/DR-002_SIMULATION_DATA_EXCEPTION.md) and the [separate populated 90-day training fixture](../SIMULATION_90_DAY/README.md). Real customer records are still pending; nothing in this request register is replaced by simulated data.

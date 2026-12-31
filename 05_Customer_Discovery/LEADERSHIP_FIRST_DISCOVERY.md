@@ -51,3 +51,7 @@ Maya prepares materials and evidence synthesis; David and Omar support later wor
 A clearly labelled fictional leadership interview may be used for PM interview practice, but the persona is not associated with any researched real organization. Practice dialogue does not constitute a real customer interview, customer testimony, market validation, stakeholder identity, dataset, measurement, or business outcome. Keep any practice notes separate and out of the evidence register; do not generate operational data or substitute hypothetical answers for actual evidence. Actual fieldwork requires informed voluntary participation and authorized evidence.
 
 Actual completed interviews verified: 0. No leadership replies, names, appointments, or consent are inferred by adopting this sequence.
+
+## Subsequent simulation-only decision
+
+The PM clarified the data creation rule and approved the [temporary simulation-data exception](../01_Project_Governance/DR-002_SIMULATION_DATA_EXCEPTION.md). Practice interview responses and the [separate training fixture](SIMULATION_90_DAY/README.md) remain fictional; real interview and commercial evidence gates are unchanged. Use existing fixture data for subsequent practice investigation, freeze the fixture at the end of interviews.

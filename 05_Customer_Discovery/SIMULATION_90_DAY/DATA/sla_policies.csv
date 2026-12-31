@@ -1,0 +1,3 @@
+policy_id,priority,effective_from,effective_to,response_target_hours,resolution_target_hours,calendar_basis,policy_note
+SIM-SLA-HIGH,HIGH,2026-09-01,,4,72,ELAPSED_HOURS,Fictional practice parameters
+SIM-SLA-STANDARD,STANDARD,2026-09-01,,8,168,ELAPSED_HOURS,Fictional practice parameters

@@ -32,7 +32,9 @@ Next milestone: obtain authorized, project-specific source records for the propo
 - [Problem hypotheses and prioritization](03_Opportunity_Register/PHASE_3A_INVOICE_DISPUTES_PRIORITIZATION.md)
 - [Competitor analysis](04_Competitor_Analysis/PHASE_3A_INVOICE_DISPUTES_COMPETITORS.md)
 - [Customer discovery workspace](05_Customer_Discovery/README.md)
-- [90-day evidence intake and six document specifications](05_Customer_Discovery/90_DAY_EVIDENCE_REQUEST/README.md)
+- [90-day evidence intake and six document specifications (real customer evidence pending)](05_Customer_Discovery/90_DAY_EVIDENCE_REQUEST/README.md)
+- [90-day synthetic training dataset and six scenario reports](05_Customer_Discovery/SIMULATION_90_DAY/README.md)
+- [PM decision: temporary simulation-data exception](01_Project_Governance/DR-002_SIMULATION_DATA_EXCEPTION.md)
 - [Customer and stakeholder register](05_Customer_Discovery/CUSTOMER_STAKEHOLDER_REGISTER.md)
 - [Validation scorecard](06_Business_Validation/PHASE_3B_INVOICE_DISPUTES_VALIDATION_SCORECARD.md)
 - [Technical feasibility](06_Business_Validation/PHASE_3A_INVOICE_DISPUTES_TECHNICAL_FEASIBILITY.md)
@@ -46,6 +48,6 @@ Next milestone: obtain authorized, project-specific source records for the propo
 
 ## Data and evidence
 
-This is the canonical repository for project documentation, code and approved public artifacts going forward. It is public. Do not commit raw customer records, private correspondence or transcripts, credentials, personal contact data, or sensitive company information. Store restricted evidence only in approved private storage; publish anonymized aggregate findings only with authorization. Never invent customer data, operational records or results; missing inputs remain unknown. The legacy research files are preserved as historical records, and current project governance takes precedence where older proposals differ.
+This is the canonical repository for project documentation, code and approved public artifacts going forward. It is public. Do not commit raw customer records, private correspondence or transcripts, credentials, personal contact data, or sensitive company information. Store restricted evidence only in approved private storage; publish anonymized aggregate findings only with authorization. Never invent actual customer data or results; missing real inputs remain unknown. A narrowly authorized, separately labeled synthetic training fixture is available during the simulation interview phase. Use it without generating redundant records; freeze it at interview completion. The legacy research files are preserved as historical records, and current project governance takes precedence where older proposals differ.
 
 The broader Global B2B Venture archive remains unchanged. This project is independent portfolio work, not a claim of employment or customer adoption.
