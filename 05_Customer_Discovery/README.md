@@ -1,7 +1,8 @@
 # Customer discovery
 
-Current state: recruitment preparation complete; customer interviews not yet verified.
+Current state: recruitment preparation complete; customer interviews not yet verified. Leadership-first sequence selected by Awunti on 31 December 2026; interview finance leadership, then process owners, frontline staff and relevant cross-functional stakeholders.
 
+- [Leadership-first interview plan](LEADERSHIP_FIRST_DISCOVERY.md)
 - [Approved Phase 3B execution plan](../01_Project_Governance/PHASE_3B_INVOICE_DISPUTES_EXECUTION_PLAN.md)
 - [Historical checkpoint](../01_Project_Governance/PHASE_3B_INVOICE_DISPUTES_CHECKPOINT.md)
 - [Structured interview guide](../06_Business_Validation/PHASE_3B_INVOICE_DISPUTES_INTERVIEW_GUIDE.md)
