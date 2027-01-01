@@ -41,6 +41,7 @@ Fictional freight supplier: **SIM-FREIGHT-01**. No real company or prospect is r
 
 1,800 in-window issued invoices plus 240 lookback invoices; case and event timestamps can precede the window for related opening history. Disputes include original and potentially duplicate/merged case records; no investigation treatment is pre-approved. Raw management reports are for practice; derive validated baselines only after profiling, relationship validation and agreed eligibility.
 
+- [Recorded-source comparison registers (use after independent investigation)](REFERENCE_REGISTERS/README.md)
 - [Data dictionary and relationships](DATA_DICTIONARY.md)
 - [Integrity validation](VALIDATION_REPORT.md)
 - [Deterministic generator](GENERATE_FIXTURE.mjs) (archived implementation, not an instruction to regenerate)
